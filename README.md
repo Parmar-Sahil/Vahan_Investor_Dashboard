@@ -92,18 +92,23 @@ python scripts/scrape_vahan.py
 - Live page structure may change; update selectors in `parse_vahan_tables` accordingly.
 - For production, consider scheduled ETL, robust error handling, and persistent storage (S3 + Parquet + DuckDB/BigQuery).
 
-## 🗺️ Roadmap (if continued)
-- State/district-level drill-downs
-- EV vs ICE segmentation
-- Seasonality decomposition & forecast (Prophet)
-- Manufacturer market-share waterfall
-- Export to CSV/XLSX and shareable permalink filters
 
-## 🎥 Submission video (what to cover — max 5 mins)
-- What you built and how to run it
-- Filters + date range demo
-- Explain QoQ vs YoY with charts
-- Top 2–3 investor insights seen in the latest data
+## 🖼 Screenshots (Demo)
+<img width="1361" height="687" alt="image" src="https://github.com/user-attachments/assets/25c78a52-df66-4359-b884-2adfc7b8e1e7" />
 
-## 💡 Bonus: Example Investor Insight
-- EV-focused 2W manufacturers show higher **YoY growth** vs legacy peers in urban-heavy states. Track if this sustains for margin expansion opportunities.
+- Dashboard Home
+- Category & Manufacturer Filters
+- Quarterly Growth Chart
+- Auto-Generated Investor Insights
+
+## ✅ Submission Checklist
+- Functional scraper (scripts/scrape_vahan.py)
+- Processed CSV output (data/vahan_registrations.csv)
+- Streamlit dashboard (app.py)
+- Growth metrics (QoQ & YoY)
+- README documentation (this file)
+
+## 👨‍💻 Author
+
+Sahil Parmar
+📅 August 2025
